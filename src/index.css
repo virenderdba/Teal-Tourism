@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 30% 96%;
+    --foreground: 25 30% 15%;
+
+    --card: 36 25% 94%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 38 30% 96%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 14 65% 48%;
+    --primary-foreground: 38 30% 96%;
+
+    --secondary: 36 40% 88%;
+    --secondary-foreground: 25 30% 15%;
+
+    --muted: 36 20% 90%;
+    --muted-foreground: 25 12% 50%;
+
+    --accent: 90 25% 35%;
+    --accent-foreground: 38 30% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 36 20% 85%;
+    --input: 36 20% 85%;
+    --ring: 14 65% 48%;
+
+    --radius: 0.75rem;
+
+    /* Custom brand tokens */
+    --terracotta: 14 65% 48%;
+    --terracotta-light: 14 55% 65%;
+    --sand: 36 40% 88%;
+    --sand-dark: 36 30% 75%;
+    --olive: 90 25% 35%;
+    --olive-light: 90 20% 50%;
+    --deep-blue: 215 50% 25%;
+    --deep-blue-light: 215 40% 40%;
+    --earth-brown: 25 45% 30%;
+    --earth-brown-light: 25 30% 45%;
+    --cream: 38 35% 92%;
+    --warm-white: 38 30% 97%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+  }
+
+  .dark {
+    --background: 25 20% 8%;
+    --foreground: 36 30% 92%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 36 30% 92%;
+
+    --popover: 25 20% 10%;
+    --popover-foreground: 36 30% 92%;
+
+    --primary: 14 60% 55%;
+    --primary-foreground: 25 20% 8%;
+
+    --secondary: 25 20% 18%;
+    --secondary-foreground: 36 30% 92%;
+
+    --muted: 25 15% 18%;
+    --muted-foreground: 36 15% 60%;
+
+    --accent: 90 20% 40%;
+    --accent-foreground: 36 30% 92%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 14 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+}
