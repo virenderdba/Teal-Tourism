@@ -13,6 +13,7 @@ import StoryDetail from "./pages/StoryDetail";
 import BookJourney from "./pages/BookJourney";
 import NotFound from "./pages/NotFound";
 
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/stories" element={<Stories />} />
             <Route path="/stories/:slug" element={<StoryDetail />} />
             <Route path="/book" element={<BookJourney />} />
+            
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logoImg from "@/assets/logo-pro-10.png";
+import logoImg from "@/assets/nav-logo-5.png";
 
 const Logo = ({ className = "" }: { className?: string }) => {
   return (
